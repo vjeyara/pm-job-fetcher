@@ -3145,5 +3145,11 @@
   "lever:spotify:dbf22fdf-5dd4-4a7e-9a2a-2438ca93790e": "2026-11-25",
   "greenhouse:adyen:8414898": "2026-11-25",
   "ashby:openai:1f1ea997-283b-4d49-b25b-e8dbe2491938": "2026-11-27",
-  "ashby:cohere:d24de9b2-35b6-456a-843e-a9e01d2facf2": "2026-11-27"
+  "ashby:cohere:d24de9b2-35b6-456a-843e-a9e01d2facf2": "2026-11-27",
+  "greenhouse:datadog:8430647": "2026-11-30",
+  "greenhouse:mongodb:8397111": "2026-11-30",
+  "greenhouse:pinterest:8357828": "2026-11-30",
+  "greenhouse:cloudflare:8396130": "2026-11-30",
+  "lever:spotify:2e14b737-4949-464f-85fe-424b15bc9b32": "2026-11-30",
+  "greenhouse:hellofresh:8430680": "2026-11-30"
 }
