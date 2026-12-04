@@ -3192,5 +3192,7 @@
   "greenhouse:adyen:8396282": "2026-12-04",
   "ashby:openai:fbf1b934-dd62-4fbc-b36e-aadf697572b8": "2026-12-04",
   "ashby:openai:3c273445-0166-4d79-9a09-355629b43cc5": "2026-12-04",
-  "ashby:openai:0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4": "2026-12-04"
+  "ashby:openai:0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4": "2026-12-04",
+  "greenhouse:lyft:8971629002": "2026-12-04",
+  "ashby:mollie:653ca035-863c-487c-bb78-0178c0061862": "2026-12-04"
 }
