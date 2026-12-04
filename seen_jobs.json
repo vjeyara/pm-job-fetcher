@@ -3194,5 +3194,17 @@
   "ashby:openai:3c273445-0166-4d79-9a09-355629b43cc5": "2026-12-04",
   "ashby:openai:0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4": "2026-12-04",
   "greenhouse:lyft:8971629002": "2026-12-04",
-  "ashby:mollie:653ca035-863c-487c-bb78-0178c0061862": "2026-12-04"
+  "ashby:mollie:653ca035-863c-487c-bb78-0178c0061862": "2026-12-04",
+  "greenhouse:stripe:8447249": "2026-12-04",
+  "greenhouse:stripe:8431441": "2026-12-04",
+  "greenhouse:datadog:8429524": "2026-12-04",
+  "greenhouse:twilio:8447758": "2026-12-04",
+  "greenhouse:toast:8442991": "2026-12-04",
+  "greenhouse:duolingo:8973067002": "2026-12-04",
+  "greenhouse:lyft:8971800002": "2026-12-04",
+  "greenhouse:lyft:8971779002": "2026-12-04",
+  "greenhouse:lyft:8971623002": "2026-12-04",
+  "greenhouse:dropbox:8431856": "2026-12-04",
+  "ashby:snowflake:820669bf-939c-406a-850b-805825b0b6a5": "2026-12-04",
+  "ashby:openai:d6870f09-938d-4fc8-bdbe-7f557b3c659c": "2026-12-04"
 }
