@@ -3209,5 +3209,14 @@
   "ashby:openai:d6870f09-938d-4fc8-bdbe-7f557b3c659c": "2026-12-04",
   "greenhouse:coinbase:8437953": "2026-12-07",
   "greenhouse:samsara:8412704": "2026-12-07",
-  "greenhouse:chime:8967435002": "2026-12-07"
+  "greenhouse:chime:8967435002": "2026-12-07",
+  "greenhouse:stripe:8439330": "2026-12-07",
+  "greenhouse:datadog:8448593": "2026-12-07",
+  "greenhouse:gitlab:8974092002": "2026-12-07",
+  "greenhouse:mongodb:8412225": "2026-12-07",
+  "greenhouse:lyft:8971627002": "2026-12-07",
+  "greenhouse:pinterest:8430338": "2026-12-07",
+  "greenhouse:okta:8411878": "2026-12-07",
+  "ashby:snowflake:b857b13c-238c-4f98-811b-c879113061b8": "2026-12-07",
+  "greenhouse:adyen:8379087": "2026-12-07"
 }
