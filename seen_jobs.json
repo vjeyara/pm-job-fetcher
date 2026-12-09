@@ -3233,5 +3233,10 @@
   "ashby:ramp:20e8c294-5cbb-45b4-ad1d-61adb804c516": "2026-12-09",
   "greenhouse:adyen:8245953": "2026-12-09",
   "ashby:openai:033f4305-b6ba-4827-9463-46f736ebfb66": "2026-12-09",
-  "greenhouse:scaleai:4761121005": "2026-12-09"
+  "greenhouse:scaleai:4761121005": "2026-12-09",
+  "greenhouse:datadog:8405975": "2026-12-09",
+  "greenhouse:figma:6282558004": "2026-12-09",
+  "greenhouse:dropbox:8430521": "2026-12-09",
+  "greenhouse:dropbox:8430522": "2026-12-09",
+  "greenhouse:celonis:8207126003": "2026-12-09"
 }
