@@ -3246,5 +3246,11 @@
   "greenhouse:duolingo:8979122002": "2026-12-10",
   "greenhouse:lyft:8979058002": "2026-12-10",
   "greenhouse:adyen:8471167": "2026-12-10",
-  "ashby:cohere:1dfe3a84-7870-4f3c-a342-f921847288c8": "2026-12-10"
+  "ashby:cohere:1dfe3a84-7870-4f3c-a342-f921847288c8": "2026-12-10",
+  "greenhouse:anthropic:5497773008": "2026-12-10",
+  "greenhouse:pagerduty:6267039004": "2026-12-10",
+  "greenhouse:duolingo:8981476002": "2026-12-10",
+  "greenhouse:lyft:8971781002": "2026-12-10",
+  "greenhouse:reddit:8434353": "2026-12-10",
+  "ashby:openai:a7c93962-2e9c-44ec-98b0-600a9ecff0da": "2026-12-10"
 }
