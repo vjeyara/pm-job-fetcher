@@ -3255,5 +3255,16 @@
   "ashby:openai:a7c93962-2e9c-44ec-98b0-600a9ecff0da": "2026-12-10",
   "greenhouse:toast:8428702": "2026-12-11",
   "greenhouse:pinterest:8458036": "2026-12-11",
-  "ashby:snowflake:a4f42e1c-ea21-4e3e-9df5-45dd8aa1da0c": "2026-12-11"
+  "ashby:snowflake:a4f42e1c-ea21-4e3e-9df5-45dd8aa1da0c": "2026-12-11",
+  "greenhouse:anthropic:5504455008": "2026-12-12",
+  "greenhouse:anthropic:5508322008": "2026-12-12",
+  "greenhouse:lattice:8977334002": "2026-12-12",
+  "greenhouse:mongodb:8398699": "2026-12-12",
+  "greenhouse:mongodb:8398697": "2026-12-12",
+  "greenhouse:chime:8984282002": "2026-12-12",
+  "greenhouse:pinterest:8443069": "2026-12-12",
+  "greenhouse:dropbox:8469734": "2026-12-12",
+  "greenhouse:dropbox:8469729": "2026-12-12",
+  "ashby:openai:cbda9e12-7087-4829-aa4a-41c8550e9564": "2026-12-12",
+  "ashby:openai:4dbef746-0bbc-44b6-bf99-fca3cafb4bd7": "2026-12-12"
 }
