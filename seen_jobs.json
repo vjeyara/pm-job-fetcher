@@ -3270,5 +3270,17 @@
   "greenhouse:coinbase:8198065": "2026-12-12",
   "greenhouse:coinbase:8480111": "2026-12-12",
   "greenhouse:coinbase:8477646": "2026-12-12",
-  "greenhouse:cloudflare:8384330": "2026-12-12"
+  "greenhouse:cloudflare:8384330": "2026-12-12",
+  "greenhouse:stripe:8400818": "2026-12-14",
+  "greenhouse:lyft:8985701002": "2026-12-14",
+  "greenhouse:lyft:8985681002": "2026-12-14",
+  "greenhouse:lyft:8985801002": "2026-12-14",
+  "greenhouse:pinterest:8444348": "2026-12-14",
+  "greenhouse:pinterest:8454917": "2026-12-14",
+  "greenhouse:instacart:8477620": "2026-12-14",
+  "greenhouse:instacart:8477619": "2026-12-14",
+  "greenhouse:elastic:8477200": "2026-12-14",
+  "greenhouse:adyen:8476636": "2026-12-14",
+  "greenhouse:complyadvantage:8980298002": "2026-12-14",
+  "greenhouse:complyadvantage:8980296002": "2026-12-14"
 }
