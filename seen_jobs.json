@@ -3282,5 +3282,7 @@
   "greenhouse:elastic:8477200": "2026-12-14",
   "greenhouse:adyen:8476636": "2026-12-14",
   "greenhouse:complyadvantage:8980298002": "2026-12-14",
-  "greenhouse:complyadvantage:8980296002": "2026-12-14"
+  "greenhouse:complyadvantage:8980296002": "2026-12-14",
+  "greenhouse:stripe:8465119": "2026-12-15",
+  "greenhouse:robinhood:8469362": "2026-12-15"
 }
