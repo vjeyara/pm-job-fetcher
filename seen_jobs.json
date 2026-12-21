@@ -3342,5 +3342,10 @@
   "greenhouse:stripe:8499999": "2026-12-21",
   "greenhouse:gitlab:8993229002": "2026-12-21",
   "greenhouse:okta:8498051": "2026-12-21",
-  "greenhouse:block:5517097008": "2026-12-21"
+  "greenhouse:block:5517097008": "2026-12-21",
+  "greenhouse:lyft:8993363002": "2026-12-21",
+  "greenhouse:instacart:8506347": "2026-12-21",
+  "greenhouse:instacart:8506345": "2026-12-21",
+  "greenhouse:elastic:8507421": "2026-12-21",
+  "greenhouse:elastic:8494462": "2026-12-21"
 }
